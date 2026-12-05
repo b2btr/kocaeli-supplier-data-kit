@@ -1,0 +1,6 @@
+record_id,synthetic_site_id,process_code,material_family,min_batch_pcs,max_batch_pcs,observed_on,evidence_state,evidence_ref,record_origin
+SIM-C001,SIM-S01,cnc_turning,aluminium_alloy,50,200,2026-04-15,self_reported,,synthetic
+SIM-C002,SIM-S02,sheet_bending,carbon_steel,100,1000,2026-06-10,document_reviewed,SIM-E01,synthetic
+SIM-C003,SIM-S03,assembly,mixed_components,,,2026-02-01,unknown,,synthetic
+SIM-C004,SIM-S01,cnc_turning,aluminium_alloy,40,150,2026-09-01,document_reviewed,SIM-E02,synthetic
+SIM-C005,SIM-S02,sheet_bending,carbon_steel,100,,2026-10-10,self_reported,,synthetic
