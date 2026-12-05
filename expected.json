@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-01",
+  "sha256": "048d8f54111b26b4829caf0ba88128a30530609419d5f41a9edcca76dfa1e7f4",
+  "raw_rows": 5,
+  "eligible_rows": 5,
+  "distinct_eligible_sites": 3,
+  "snapshot_records": [
+    "SIM-C003",
+    "SIM-C004",
+    "SIM-C005"
+  ],
+  "complete_batch_bounds": 1,
+  "evidence_state_counts": {
+    "document_reviewed": 1,
+    "self_reported": 1,
+    "unknown": 1
+  }
+}
