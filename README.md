@@ -89,5 +89,5 @@ A useful discussion question is what this table is good enough to support. It ca
 - [IETF RFC 4180: Common Format and MIME Type for CSV Files](https://www.rfc-editor.org/rfc/rfc4180), a starting point for comma-delimited interchange. This fixture explicitly uses LF as a release convention rather than claiming byte-level conformance to every RFC 4180 detail.
 - [Python: `csv` standard library documentation](https://docs.python.org/3/library/csv.html), for explicit newline and reader behaviour.
 
-Project context, not a data source: the [TürkiyeLİT company catalogue interface](https://turkiyelit.com/firmalar) illustrates where a capability dictionary could be relevant. No records in this resource came from that interface. There is no need to visit it to reproduce the exercise.
+Project context, not a data source: the [KOCAELİT regional supplier directory](https://kocaelit.org.tr/firmalar) and the [TÜRKİYELİT nationwide company catalogue](https://turkiyelit.com/firmalar) illustrate two settings in which a capability dictionary could be relevant. The first focuses on Kocaeli; the second covers Türkiye. No records in this resource came from either interface. Neither site is required to reproduce the exercise.
 
