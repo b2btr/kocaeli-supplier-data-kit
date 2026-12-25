@@ -82,6 +82,10 @@ Accessibility is also a practical release consideration. Publish the dictionary 
 
 A useful discussion question is what this table is good enough to support. It can support a reproducible coding exercise and a bounded discussion about whether a record is fresh or complete. It cannot tell a buyer whom to contract with, show that a platform has live suppliers, or support a national export claim. Keeping those boundaries in writing gives the resource its credibility. The best test of this companion is whether a person who has never heard of its publisher can reproduce the answer, disagree with the schema and improve it without signing in anywhere.
 
+## Companion exercise
+
+[RFQ quote comparability: an auditable seven-offer exercise](rfq-comparability.md) extends the kit from capability claims to normalising offers against a frozen request. All example records are synthetic and no platform account is required.
+
 ## Further reading
 
 - [W3C: Model for Tabular Data and Metadata on the Web](https://www.w3.org/TR/tabular-data-model/), for the distinction between raw representations, tables, keys and metadata.
